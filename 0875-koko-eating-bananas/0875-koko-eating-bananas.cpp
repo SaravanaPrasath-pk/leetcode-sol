@@ -4,7 +4,6 @@ public:
         int l=1,r=0;
         for(int i:piles){
             r=max(i,r);
-            l=min(i,l);
         }
         while(l<r){
             int mid=l+(r-l)/2;
