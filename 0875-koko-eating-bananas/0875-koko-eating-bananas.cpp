@@ -17,7 +17,7 @@ public:
                     sum++;
                 }
             }
-            cout<<l<<" "<<r<<" "<<mid<<" "<<sum<<endl;
+           // cout<<l<<" "<<r<<" "<<mid<<" "<<sum<<endl;
             if(sum>h){
                 l=mid+1;
             }
