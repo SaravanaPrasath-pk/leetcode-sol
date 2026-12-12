@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Two Pointers
 |  |
@@ -53,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+## Binary Search
+|  |
+| ------- |
+| [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
