@@ -7,9 +7,8 @@ public:
         }
         for(int k=0;k<op.size();k++){
             int i=m[op[k][0]];
+            nums[m[op[k][0]]]=op[k][1];
             m[op[k][1]]=i;
-            nums[i]=op[k][1];
-            m.erase(op[k][0]);
         }
         return nums;
     }
