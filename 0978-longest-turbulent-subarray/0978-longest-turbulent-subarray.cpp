@@ -19,10 +19,7 @@ public:
             }
         }
         int tm=0,cm=1;
-        for(int i:dp){
-            cout<<i<<" ";
-        }
-        cout<<endl;
+
         int uc=0;
         for(int i=0;i+1<s;i++){
             if(dp[i]!=0 && dp[i]+dp[i+1]==0){
@@ -35,8 +32,6 @@ public:
                 }
                 cm=1;
             }
-
-            cout<<tm<<endl;
         }
        
         
