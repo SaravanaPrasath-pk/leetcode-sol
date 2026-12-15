@@ -20,12 +20,6 @@ public:
                 }
             }
         }
-        for(int i=1;i<=r;i++){
-            for(int j=1;j<=c;j++){
-                cout<<dp[i][j]<<" ";
-            }
-            cout<<endl;
-        }
         vector<vector<int>> ans;
         for(int i=1;i<=r;i++){
             for(int j=1;j<=c;j++){
