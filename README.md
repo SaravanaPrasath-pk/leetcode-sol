@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
 | [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
+| [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -72,4 +73,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
+## Depth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
