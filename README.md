@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0978-longest-turbulent-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0978-longest-turbulent-subarray) |
 ## Sliding Window
 |  |
