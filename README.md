@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -111,4 +113,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
