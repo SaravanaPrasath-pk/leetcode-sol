@@ -4,7 +4,6 @@ public:
         int y=0;
         for(int i:nums){
             y^=i;
-            cout<<y<<endl;
         }
         return y;
     }
