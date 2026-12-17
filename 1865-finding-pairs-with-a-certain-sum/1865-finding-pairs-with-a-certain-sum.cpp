@@ -1,10 +1,18 @@
 class FindSumPairs {
     vector<int> nums1,nums2;
     map<int,int> m;
+    map<int,int> m1;
 public:
     FindSumPairs(vector<int>& nums, vector<int>& num) {
         for(int i:nums){
             nums1.push_back(i);
+            if(m1.find(i)==m1.end()){
+                m1[i]=1;
+            }
+            else{
+                m1[i]++;
+            }
+
         }
         for(int i:num){
             if(m.find(i)==m.end()){
@@ -31,12 +39,12 @@ public:
     
     int count(int tot) {
         int ans=0;
-        for(int i:nums1){
-            if(tot>=i){
-                int k=tot-i;
-                if(m.find(k)!=m.end()){
-                    ans+=m[k];
-                }
+        for(auto [x,y]:m1){
+            if(x>tot){
+                break;
+            }
+            if(m.find(tot-x)!=m.end()){
+                ans+=(m1[x]*m[tot-x]);
             }
         }
         return ans;
