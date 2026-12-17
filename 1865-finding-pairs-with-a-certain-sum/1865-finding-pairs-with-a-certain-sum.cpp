@@ -1,6 +1,6 @@
 class FindSumPairs {
     vector<int> nums1,nums2;
-    map<int,int> m;
+    unordered_map<int,int> m;
     map<int,int> m1;
 public:
     FindSumPairs(vector<int>& nums, vector<int>& num) {
