@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -135,8 +137,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 ## Pigeonhole Principle
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
