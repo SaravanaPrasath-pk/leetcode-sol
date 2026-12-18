@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0011-container-with-most-water) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -158,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
+## Counting
+|  |
+| ------- |
+| [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 <!---LeetCode Topics End-->
