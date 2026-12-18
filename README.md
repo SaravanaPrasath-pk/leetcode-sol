@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0009-palindrome-number) |
 | [0263-ugly-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0263-ugly-number) |
+| [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [3360-stone-removal-game](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
 | [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [0978-longest-turbulent-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0978-longest-turbulent-subarray) |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
 ## Depth-First Search
 |  |
@@ -128,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
