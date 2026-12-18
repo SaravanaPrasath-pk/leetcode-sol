@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 ## Hash Table
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0011-container-with-most-water) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
