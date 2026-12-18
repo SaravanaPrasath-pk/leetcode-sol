@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool checkSubarraySum(vector<int>& nums, int k) {
-        map<int, int> m;
+        unordered_map<int, int> m;
         m[0] = -1;
         int s=0;
         for (int i = 0; i < nums.size(); i++) {
