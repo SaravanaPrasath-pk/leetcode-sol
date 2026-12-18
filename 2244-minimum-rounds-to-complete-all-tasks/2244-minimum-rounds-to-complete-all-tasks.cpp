@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minimumRounds(vector<int>& tasks) {
-        map<int,int> m;
+        unordered_map<int,int> m;
         int ans=0;
         for(int i:tasks){
             m[i]++;
