@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 ## Hash Table
 |  |
 | ------- |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -101,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 | [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
 | [0978-longest-turbulent-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0978-longest-turbulent-subarray) |
 ## Sliding Window
@@ -120,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
