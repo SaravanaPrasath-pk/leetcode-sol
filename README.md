@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
+| [2661-first-completely-painted-row-or-column](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2661-first-completely-painted-row-or-column) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
+| [2661-first-completely-painted-row-or-column](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2661-first-completely-painted-row-or-column) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Binary Indexed Tree
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1020-number-of-enclaves](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1020-number-of-enclaves) |
 | [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
+| [2661-first-completely-painted-row-or-column](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2661-first-completely-painted-row-or-column) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Dynamic Programming
 |  |
