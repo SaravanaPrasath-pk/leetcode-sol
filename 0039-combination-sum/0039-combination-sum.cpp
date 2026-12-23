@@ -17,8 +17,7 @@ public:
         }
     }
     vector<vector<int>> combinationSum(vector<int>& can, int target) {
-        
-        sort(can.begin(),can.end());
+        //sort(can.begin(),can.end());
         vector<vector<int>> ans;
         for(int i=0;i<can.size();i++){
            
