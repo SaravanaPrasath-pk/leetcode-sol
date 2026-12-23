@@ -19,7 +19,7 @@ public:
                 return p;
             }
             p++;
-            cout<<dpr[x]<<" "<<dpc[y]<<" "<<c<<endl;
+  
         }
         return p;
     }
