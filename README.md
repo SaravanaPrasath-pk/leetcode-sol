@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0009-palindrome-number) |
+| [0067-add-binary](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0067-add-binary) |
 | [0263-ugly-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0263-ugly-number) |
 | [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [3360-stone-removal-game](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3360-stone-removal-game) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0067-add-binary) |
 | [2295-replace-elements-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3360-stone-removal-game) |
 ## Array
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0067-add-binary) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
 | [1844-replace-all-digits-with-characters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1844-replace-all-digits-with-characters) |
 ## Stack
@@ -152,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Design
