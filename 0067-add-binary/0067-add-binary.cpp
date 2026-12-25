@@ -29,15 +29,11 @@ public:
             i--;
             j--;
         }
-        for(char m:ans){
-            cout<<m;
-        }
-        cout<<" "<<c<<endl;
         //cout<<ans<<" "<<c<<" "<<i<<endl;
         while(i>=0){
             int c1=a[i]-'0';
             c1+=c;
-           cout<<c1<<endl;
+           //cout<<c1<<endl;
             if(c1==0){
                 ans.push_back('0');
                 c=0;
@@ -71,9 +67,6 @@ public:
                 c=1;
             }
             j--;
-        }
-        for(char m:ans){
-            cout<<m;
         }
         if(c==1){
             ans.push_back('1');
