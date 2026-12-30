@@ -2,7 +2,7 @@ class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
         vector<string> ans;
-        map<string,int> m;
+        unordered_map<string,int> m;
         for(string i:arr){
             if(m.find(i)==m.end()){
                 m[i]=0;
