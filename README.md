@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0042-trapping-rain-water) |
+| [0074-search-a-2d-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0152-maximum-product-subarray) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0033-search-in-rotated-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0074-search-a-2d-matrix) |
 | [1020-number-of-enclaves](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1020-number-of-enclaves) |
 | [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 | [2661-first-completely-painted-row-or-column](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2661-first-completely-painted-row-or-column) |
