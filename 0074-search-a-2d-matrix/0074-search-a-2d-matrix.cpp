@@ -8,7 +8,7 @@ public:
             int mid=(x+y)/2;
             int nr=mid/c;
             int nc=mid-nr*c;
-            cout<<x<<" "<<y<<" "<<nr<<" "<<nc<<endl;
+           // cout<<x<<" "<<y<<" "<<nr<<" "<<nc<<endl;
             if(matrix[nr][nc]==target){
                 return true;
             }
