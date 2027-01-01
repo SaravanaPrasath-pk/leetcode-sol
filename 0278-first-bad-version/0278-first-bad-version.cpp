@@ -15,7 +15,7 @@ public:
                 l=mid+1;
             }
         }
-        cout<<l<<" "<<r<<endl;
+        //cout<<l<<" "<<r<<endl;
         return l;
     }
 };
