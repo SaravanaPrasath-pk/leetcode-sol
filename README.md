@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2226-maximum-candies-allocated-to-k-children) |
 ## Prefix Sum
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
