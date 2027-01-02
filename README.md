@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1796-second-largest-digit-in-a-string) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0067-add-binary) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
