@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0275-h-index-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0523-continuous-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0523-continuous-subarray-sum) |
 | [0848-shifting-letters](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0848-shifting-letters) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0278-first-bad-version) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0875-koko-eating-bananas](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0875-koko-eating-bananas) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2226-maximum-candies-allocated-to-k-children) |
 ## Prefix Sum
@@ -142,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0074-search-a-2d-matrix) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1020-number-of-enclaves](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1020-number-of-enclaves) |
 | [1992-find-all-groups-of-farmland](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/1992-find-all-groups-of-farmland) |
 | [2661-first-completely-painted-row-or-column](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/2661-first-completely-painted-row-or-column) |
@@ -203,4 +207,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0278-first-bad-version) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SaravanaPrasath-pk/leetcode-sol/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
